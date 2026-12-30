@@ -11,7 +11,7 @@
 > 🤖 هوش مصنوعی، Python، React، Docker و ...
 
 آخرین بروزرسانی:
-**2026-12-29 03:54 UTC**
+**2026-12-30 02:04 UTC**
 ---
 ## درباره پروژه
 
@@ -37,225 +37,225 @@
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 571853 | Markdown |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 560268 | - |
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 506917 | Python |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460683 | TypeScript |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 404540 | Python |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397004 | TypeScript |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 381959 | Python |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | ⭐ 374738 | TypeScript |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | ⭐ 366234 | - |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | ⭐ 359602 | Shell |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 350990 | - |
-| [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 345137 | Shell |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 343206 | Python |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331163 | JavaScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 301806 | TypeScript |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 292562 | Python |
-| [996icu/996.ICU](https://github.com/996icu/996.ICU) | ⭐ 277174 | - |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277019 | Python |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 269764 | - |
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | ⭐ 572101 | Markdown |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | ⭐ 560868 | - |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 507168 | Python |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460712 | TypeScript |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 404574 | Python |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397052 | TypeScript |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 382103 | Python |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | ⭐ 374787 | TypeScript |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | ⭐ 366283 | - |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | ⭐ 360894 | Shell |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 351316 | - |
+| [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 345617 | Shell |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 343448 | Python |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331768 | JavaScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 302411 | TypeScript |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 292614 | Python |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277551 | Python |
+| [996icu/996.ICU](https://github.com/996icu/996.ICU) | ⭐ 277176 | - |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 270067 | - |
 
 ---
 ## 🔥 ترند امروز
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp) | ⭐ 18 | C++ |
-| [tellmevx-cell/SottoAWA](https://github.com/tellmevx-cell/SottoAWA) | ⭐ 4 | C# |
-| [hailinyz/christmas-snow-night](https://github.com/hailinyz/christmas-snow-night) | ⭐ 3 | JavaScript |
-| [eowu/jkhy-map](https://github.com/eowu/jkhy-map) | ⭐ 3 | JavaScript |
-| [annie777777/AwakeDots](https://github.com/annie777777/AwakeDots) | ⭐ 3 | Objective-C |
-| [BlueCatsong/research-plot-atlas](https://github.com/BlueCatsong/research-plot-atlas) | ⭐ 3 | Python |
-| [ezchr/Aurora](https://github.com/ezchr/Aurora) | ⭐ 3 | C# |
-| [frankchu91/elemental-agent-skills](https://github.com/frankchu91/elemental-agent-skills) | ⭐ 3 | Python |
-| [onionmixer/Water1-Engine](https://github.com/onionmixer/Water1-Engine) | ⭐ 2 | C |
-| [Leanks-Work/numworks-advanced-emulator](https://github.com/Leanks-Work/numworks-advanced-emulator) | ⭐ 2 | TypeScript |
-| [auxdev2/freemail](https://github.com/auxdev2/freemail) | ⭐ 2 | Rust |
-| [pauliscoool/maximus-core](https://github.com/pauliscoool/maximus-core) | ⭐ 2 | JavaScript |
-| [tobiccino/petmouse](https://github.com/tobiccino/petmouse) | ⭐ 2 | Swift |
-| [stamp-red/MAPP](https://github.com/stamp-red/MAPP) | ⭐ 2 | - |
-| [cloudx99/ps5-1422-hvdump](https://github.com/cloudx99/ps5-1422-hvdump) | ⭐ 2 | C |
-| [ryogrid/SimpleDB_Blood](https://github.com/ryogrid/SimpleDB_Blood) | ⭐ 2 | Shell |
-| [harshath0704/-18-pink-tulips](https://github.com/harshath0704/-18-pink-tulips) | ⭐ 2 | JavaScript |
-| [gosuda/go-pui](https://github.com/gosuda/go-pui) | ⭐ 2 | Go |
-| [OwlMobile-Studio/OwlShell](https://github.com/OwlMobile-Studio/OwlShell) | ⭐ 2 | TypeScript |
-| [PratikA/CYBERSECURITY_RESEARCH](https://github.com/PratikA/CYBERSECURITY_RESEARCH) | ⭐ 2 | - |
+| [Jackwebs77/flashloan-arbitrage-bot](https://github.com/Jackwebs77/flashloan-arbitrage-bot) | ⭐ 71 | Solidity |
+| [mitsuhiko/pi-3d-printing](https://github.com/mitsuhiko/pi-3d-printing) | ⭐ 9 | TypeScript |
+| [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) | ⭐ 4 | - |
+| [TheRelNovaa/Animal-Company-0.11](https://github.com/TheRelNovaa/Animal-Company-0.11) | ⭐ 3 | C# |
+| [zhast/subscription-calendar](https://github.com/zhast/subscription-calendar) | ⭐ 3 | Swift |
+| [iznoguuud/ThemeUi](https://github.com/iznoguuud/ThemeUi) | ⭐ 2 | Pascal |
+| [robin00795/gta6-refuel-mod](https://github.com/robin00795/gta6-refuel-mod) | ⭐ 2 | Rust |
+| [LearningPathX/hpe6-a86-study-guide](https://github.com/LearningPathX/hpe6-a86-study-guide) | ⭐ 2 | - |
+| [fluency753/Celeste-Fastest-TAS](https://github.com/fluency753/Celeste-Fastest-TAS) | ⭐ 2 | - |
+| [LearningPathX/ab-400-study-guide](https://github.com/LearningPathX/ab-400-study-guide) | ⭐ 2 | - |
+| [LearningPathX/dp-600-study-guide](https://github.com/LearningPathX/dp-600-study-guide) | ⭐ 2 | - |
+| [LearningPathX/ai-300-study-guide](https://github.com/LearningPathX/ai-300-study-guide) | ⭐ 2 | - |
+| [LearningPathX/ab-731-study-guide](https://github.com/LearningPathX/ab-731-study-guide) | ⭐ 2 | - |
+| [TahaUNL/h3vr2-coop](https://github.com/TahaUNL/h3vr2-coop) | ⭐ 2 | C++ |
+| [LearningPathX/3v0-24.25-study-guide](https://github.com/LearningPathX/3v0-24.25-study-guide) | ⭐ 2 | - |
+| [vibheksoni/chatgpt-computer-use-mcp](https://github.com/vibheksoni/chatgpt-computer-use-mcp) | ⭐ 2 | JavaScript |
+| [tiann-lee/cyberpunk-night-city](https://github.com/tiann-lee/cyberpunk-night-city) | ⭐ 2 | - |
+| [intentd/waas](https://github.com/intentd/waas) | ⭐ 1 | Go |
+| [enmanueleperezart/mvc2pc-port](https://github.com/enmanueleperezart/mvc2pc-port) | ⭐ 1 | - |
+| [Crossbatstep/gta-6-github](https://github.com/Crossbatstep/gta-6-github) | ⭐ 1 | - |
 
 ---
 ## 📈 ترند هفته
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | ⭐ 10865 | Rust |
-| [yetone/alma](https://github.com/yetone/alma) | ⭐ 7766 | Go |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ⭐ 6049 | C |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ⭐ 4355 | JavaScript |
-| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | ⭐ 2808 | - |
-| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | ⭐ 2592 | JavaScript |
-| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | ⭐ 1958 | JavaScript |
-| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | ⭐ 1947 | C++ |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | ⭐ 1784 | C++ |
-| [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | ⭐ 1516 | Swift |
-| [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) | ⭐ 1496 | Python |
-| [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | ⭐ 1261 | Python |
-| [imetn/homelab-os](https://github.com/imetn/homelab-os) | ⭐ 1149 | Go |
-| [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | ⭐ 1117 | Python |
-| [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | ⭐ 1078 | Objective-C |
-| [geliatikah/robrun](https://github.com/geliatikah/robrun) | ⭐ 1056 | CSS |
-| [Lavenderbytreat/Lossless-Scaling-Desktop](https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop) | ⭐ 1043 | HTML |
-| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | ⭐ 960 | JavaScript |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | ⭐ 960 | Python |
-| [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage) | ⭐ 939 | JavaScript |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | ⭐ 12104 | Rust |
+| [yetone/alma](https://github.com/yetone/alma) | ⭐ 8064 | Go |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | ⭐ 6901 | C |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | ⭐ 4983 | JavaScript |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | ⭐ 2464 | C++ |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | ⭐ 2358 | C |
+| [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | ⭐ 2076 | TypeScript |
+| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | ⭐ 2059 | C++ |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | ⭐ 1956 | JavaScript |
+| [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | ⭐ 1647 | Swift |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | ⭐ 1595 | Kotlin |
+| [constantterm/gln](https://github.com/constantterm/gln) | ⭐ 1464 | Lean |
+| [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | ⭐ 1271 | Python |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | ⭐ 1187 | JavaScript |
+| [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | ⭐ 1132 | Python |
+| [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | ⭐ 1128 | Objective-C |
+| [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | ⭐ 1114 | TypeScript |
+| [FogTsuchikage/Lossless-Scaling-Desktop](https://github.com/FogTsuchikage/Lossless-Scaling-Desktop) | ⭐ 1108 | HTML |
+| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | ⭐ 1007 | Rust |
+| [EddizEge/nobody](https://github.com/EddizEge/nobody) | ⭐ 972 | TypeScript |
 
 ---
 ## 🚀 ترند ماه
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ⭐ 46398 | Python |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | ⭐ 41317 | Rust |
-| [anthropics/rattle](https://github.com/anthropics/rattle) | ⭐ 34151 | Rust |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | ⭐ 25870 | - |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | ⭐ 22777 | C++ |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | ⭐ 20402 | C |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | ⭐ 19524 | C |
-| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ⭐ 12259 | C |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | ⭐ 10865 | Rust |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐ 9905 | JavaScript |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) | ⭐ 9520 | JavaScript |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⭐ 9431 | Python |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ⭐ 8767 | C++ |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | ⭐ 8613 | JavaScript |
-| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐ 8514 | JavaScript |
-| [yetone/alma](https://github.com/yetone/alma) | ⭐ 7766 | Go |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | ⭐ 7522 | HTML |
-| [future-agi/omega](https://github.com/future-agi/omega) | ⭐ 7278 | TypeScript |
-| [sai2fast/zword](https://github.com/sai2fast/zword) | ⭐ 7147 | Rust |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | ⭐ 6924 | Rust |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | ⭐ 47067 | Python |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | ⭐ 41931 | Rust |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | ⭐ 34369 | Rust |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | ⭐ 26120 | - |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | ⭐ 23618 | C |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | ⭐ 23412 | C++ |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | ⭐ 20017 | C |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | ⭐ 12354 | C |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | ⭐ 12104 | Rust |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐ 10009 | JavaScript |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | ⭐ 9737 | JavaScript |
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | ⭐ 9676 | Python |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | ⭐ 8906 | C++ |
+| [azakhary/humanoit](https://github.com/azakhary/humanoit) | ⭐ 8880 | JavaScript |
+| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐ 8350 | JavaScript |
+| [yetone/alma](https://github.com/yetone/alma) | ⭐ 8064 | Go |
+| [future-agi/omega](https://github.com/future-agi/omega) | ⭐ 7782 | TypeScript |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | ⭐ 7752 | HTML |
+| [sai2fast/zword](https://github.com/sai2fast/zword) | ⭐ 7253 | Rust |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | ⭐ 7096 | Rust |
 
 ---
 ## 💎 Hidden Gems
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
+| [JabRef/jabref](https://github.com/JabRef/jabref) | ⭐ 5000 | Java |
 | [kazzkiq/balloon.css](https://github.com/kazzkiq/balloon.css) | ⭐ 5000 | CSS |
 | [brunophilipe/Cakebrew](https://github.com/brunophilipe/Cakebrew) | ⭐ 5000 | Objective-C |
 | [ddnexus/pagy](https://github.com/ddnexus/pagy) | ⭐ 4999 | Ruby |
 | [preservim/nerdcommenter](https://github.com/preservim/nerdcommenter) | ⭐ 4999 | Vim Script |
-| [gameplay3d/gameplay](https://github.com/gameplay3d/gameplay) | ⭐ 4999 | C++ |
 | [jnordberg/gif.js](https://github.com/jnordberg/gif.js) | ⭐ 4998 | JavaScript |
-| [Yara-Rules/rules](https://github.com/Yara-Rules/rules) | ⭐ 4998 | YARA |
-| [Zejun-Yang/AniPortrait](https://github.com/Zejun-Yang/AniPortrait) | ⭐ 4998 | Python |
-| [SCIR-HI/Huatuo-Llama-Med-Chinese](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese) | ⭐ 4998 | Python |
-| [roncoo/roncoo-pay](https://github.com/roncoo/roncoo-pay) | ⭐ 4997 | Java |
-| [JabRef/jabref](https://github.com/JabRef/jabref) | ⭐ 4996 | Java |
-| [securo-finance/securo](https://github.com/securo-finance/securo) | ⭐ 4996 | Python |
+| [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | ⭐ 4998 | Pascal |
+| [roncoo/roncoo-pay](https://github.com/roncoo/roncoo-pay) | ⭐ 4998 | Java |
+| [Zejun-Yang/AniPortrait](https://github.com/Zejun-Yang/AniPortrait) | ⭐ 4997 | Python |
+| [Yara-Rules/rules](https://github.com/Yara-Rules/rules) | ⭐ 4997 | YARA |
+| [SCIR-HI/Huatuo-Llama-Med-Chinese](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese) | ⭐ 4997 | Python |
+| [react-native-webrtc/react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) | ⭐ 4996 | Java |
+| [goravel/goravel](https://github.com/goravel/goravel) | ⭐ 4996 | Go |
 | [dschep/ntfy](https://github.com/dschep/ntfy) | ⭐ 4995 | Python |
+| [mycolorway/simditor](https://github.com/mycolorway/simditor) | ⭐ 4995 | JavaScript |
 | [sintaxi/harp](https://github.com/sintaxi/harp) | ⭐ 4995 | JavaScript |
-| [goravel/goravel](https://github.com/goravel/goravel) | ⭐ 4995 | Go |
 | [PKUFlyingPig/Self-learning-Computer-Science](https://github.com/PKUFlyingPig/Self-learning-Computer-Science) | ⭐ 4995 | - |
 | [togethercomputer/RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data) | ⭐ 4995 | Python |
 | [hudson-and-thames/mlfinlab](https://github.com/hudson-and-thames/mlfinlab) | ⭐ 4995 | Python |
-| [react-native-webrtc/react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) | ⭐ 4994 | Java |
-| [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) | ⭐ 4994 | TypeScript |
+| [anonaddy/anonaddy](https://github.com/anonaddy/anonaddy) | ⭐ 4993 | PHP |
 
 ---
 ## 🐍 Python
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 506917 | Python |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 404540 | Python |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 381959 | Python |
-| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 343206 | Python |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 292562 | Python |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277019 | Python |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | ⭐ 507168 | Python |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐ 404574 | Python |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | ⭐ 382103 | Python |
+| [vinta/awesome-python](https://github.com/vinta/awesome-python) | ⭐ 343448 | Python |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | ⭐ 292614 | Python |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277551 | Python |
 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | ⭐ 227047 | Python |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ⭐ 219201 | Python |
-| [anthropics/skills](https://github.com/anthropics/skills) | ⭐ 213227 | Python |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 205152 | Python |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | ⭐ 219433 | Python |
+| [anthropics/skills](https://github.com/anthropics/skills) | ⭐ 213533 | Python |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 205392 | Python |
 
 ---
 ## 🐍 JavaScript
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331163 | JavaScript |
-| [react/react](https://github.com/react/react) | ⭐ 251681 | JavaScript |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 221279 | JavaScript |
-| [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | ⭐ 196801 | JavaScript |
-| [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | ⭐ 186743 | JavaScript |
-| [twbs/bootstrap](https://github.com/twbs/bootstrap) | ⭐ 175699 | JavaScript |
-| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | ⭐ 160015 | JavaScript |
-| [airbnb/javascript](https://github.com/airbnb/javascript) | ⭐ 148030 | JavaScript |
-| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144163 | JavaScript |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ⭐ 134678 | JavaScript |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331768 | JavaScript |
+| [react/react](https://github.com/react/react) | ⭐ 251699 | JavaScript |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 221942 | JavaScript |
+| [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | ⭐ 196790 | JavaScript |
+| [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) | ⭐ 186745 | JavaScript |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | ⭐ 175701 | JavaScript |
+| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | ⭐ 160043 | JavaScript |
+| [airbnb/javascript](https://github.com/airbnb/javascript) | ⭐ 148013 | JavaScript |
+| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144189 | JavaScript |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ⭐ 135045 | JavaScript |
 
 ---
 ## 🐍 TypeScript
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460683 | TypeScript |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397004 | TypeScript |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | ⭐ 374738 | TypeScript |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 301807 | TypeScript |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225092 | TypeScript |
-| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 220634 | TypeScript |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215886 | TypeScript |
-| [vuejs/vue](https://github.com/vuejs/vue) | ⭐ 210477 | TypeScript |
-| [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 194835 | TypeScript |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460712 | TypeScript |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397052 | TypeScript |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | ⭐ 374787 | TypeScript |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 302411 | TypeScript |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225548 | TypeScript |
+| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 223222 | TypeScript |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215984 | TypeScript |
+| [vuejs/vue](https://github.com/vuejs/vue) | ⭐ 210479 | TypeScript |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | ⭐ 194860 | TypeScript |
 
 ---
 ## 🐍 Go
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 202549 | Go |
-| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 191766 | Go |
-| [golang/go](https://github.com/golang/go) | ⭐ 138710 | Go |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 129268 | Go |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 127993 | Go |
-| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | ⭐ 112256 | Go |
-| [fatedier/frp](https://github.com/fatedier/frp) | ⭐ 111339 | Go |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | ⭐ 96300 | Go |
-| [syncthing/syncthing](https://github.com/syncthing/syncthing) | ⭐ 92284 | Go |
-| [gohugoio/hugo](https://github.com/gohugoio/hugo) | ⭐ 91103 | Go |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | ⭐ 202751 | Go |
+| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 191879 | Go |
+| [golang/go](https://github.com/golang/go) | ⭐ 138727 | Go |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 129456 | Go |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 128013 | Go |
+| [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | ⭐ 112270 | Go |
+| [fatedier/frp](https://github.com/fatedier/frp) | ⭐ 111345 | Go |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | ⭐ 96711 | Go |
+| [syncthing/syncthing](https://github.com/syncthing/syncthing) | ⭐ 92306 | Go |
+| [gohugoio/hugo](https://github.com/gohugoio/hugo) | ⭐ 91107 | Go |
 
 ---
 ## 🐍 Rust
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | ⭐ 237314 | Rust |
-| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | ⭐ 194005 | Rust |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 168427 | Rust |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 164763 | Rust |
-| [openai/codex](https://github.com/openai/codex) | ⭐ 140480 | Rust |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138225 | Rust |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | ⭐ 132280 | Rust |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 122409 | Rust |
-| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | ⭐ 114339 | Rust |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | ⭐ 110731 | Rust |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | ⭐ 237659 | Rust |
+| [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | ⭐ 194017 | Rust |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 168767 | Rust |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165046 | Rust |
+| [openai/codex](https://github.com/openai/codex) | ⭐ 140604 | Rust |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138462 | Rust |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | ⭐ 133076 | Rust |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | ⭐ 122471 | Rust |
+| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | ⭐ 114365 | Rust |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | ⭐ 110818 | Rust |
 
 ---
 ## 🐍 PHP
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | ⭐ 75593 | PHP |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68810 | PHP |
-| [nextcloud/server](https://github.com/nextcloud/server) | ⭐ 38097 | PHP |
-| [laravel/framework](https://github.com/laravel/framework) | ⭐ 35432 | PHP |
-| [filamentphp/filament](https://github.com/filamentphp/filament) | ⭐ 32804 | PHP |
-| [symfony/symfony](https://github.com/symfony/symfony) | ⭐ 31520 | PHP |
-| [blueimp/jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload) | ⭐ 30658 | PHP |
-| [composer/composer](https://github.com/composer/composer) | ⭐ 29605 | PHP |
-| [bagisto/bagisto](https://github.com/bagisto/bagisto) | ⭐ 28698 | PHP |
+| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | ⭐ 75613 | PHP |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68829 | PHP |
+| [nextcloud/server](https://github.com/nextcloud/server) | ⭐ 38104 | PHP |
+| [laravel/framework](https://github.com/laravel/framework) | ⭐ 35435 | PHP |
+| [filamentphp/filament](https://github.com/filamentphp/filament) | ⭐ 32809 | PHP |
+| [symfony/symfony](https://github.com/symfony/symfony) | ⭐ 31515 | PHP |
+| [blueimp/jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload) | ⭐ 30657 | PHP |
+| [composer/composer](https://github.com/composer/composer) | ⭐ 29606 | PHP |
+| [bagisto/bagisto](https://github.com/bagisto/bagisto) | ⭐ 28710 | PHP |
 | [fzaninotto/Faker](https://github.com/fzaninotto/Faker) | ⭐ 26586 | PHP |
 
 ---
@@ -263,160 +263,160 @@
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | ⭐ 104245 | Java |
-| [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | ⭐ 95020 | Java |
-| [macrozheng/mall](https://github.com/macrozheng/mall) | ⭐ 85143 | Java |
+| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | ⭐ 104319 | Java |
+| [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | ⭐ 95019 | Java |
+| [macrozheng/mall](https://github.com/macrozheng/mall) | ⭐ 85139 | Java |
 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | ⭐ 82159 | Java |
-| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | ⭐ 79689 | Java |
-| [doocs/advanced-java](https://github.com/doocs/advanced-java) | ⭐ 79192 | Java |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | ⭐ 79682 | Java |
+| [doocs/advanced-java](https://github.com/doocs/advanced-java) | ⭐ 79187 | Java |
 | [MisterBooo/LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | ⭐ 76714 | Java |
-| [termux/termux-app](https://github.com/termux/termux-app) | ⭐ 68140 | Java |
-| [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | ⭐ 67667 | Java |
-| [kdn251/interviews](https://github.com/kdn251/interviews) | ⭐ 65550 | Java |
+| [termux/termux-app](https://github.com/termux/termux-app) | ⭐ 68203 | Java |
+| [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | ⭐ 67670 | Java |
+| [kdn251/interviews](https://github.com/kdn251/interviews) | ⭐ 65547 | Java |
 
 ---
 ## 🐍 C++
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ⭐ 200420 | C++ |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ⭐ 141114 | C++ |
-| [react/react-native](https://github.com/react/react-native) | ⭐ 127261 | C++ |
-| [electron/electron](https://github.com/electron/electron) | ⭐ 124702 | C++ |
-| [godotengine/godot](https://github.com/godotengine/godot) | ⭐ 123106 | C++ |
-| [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 105801 | C++ |
-| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | ⭐ 92584 | C++ |
-| [opencv/opencv](https://github.com/opencv/opencv) | ⭐ 92241 | C++ |
-| [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | ⭐ 78147 | C++ |
-| [ocornut/imgui](https://github.com/ocornut/imgui) | ⭐ 77669 | C++ |
+| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ⭐ 200442 | C++ |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | ⭐ 141216 | C++ |
+| [react/react-native](https://github.com/react/react-native) | ⭐ 127264 | C++ |
+| [electron/electron](https://github.com/electron/electron) | ⭐ 124701 | C++ |
+| [godotengine/godot](https://github.com/godotengine/godot) | ⭐ 123175 | C++ |
+| [microsoft/terminal](https://github.com/microsoft/terminal) | ⭐ 105791 | C++ |
+| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | ⭐ 92586 | C++ |
+| [opencv/opencv](https://github.com/opencv/opencv) | ⭐ 92273 | C++ |
+| [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | ⭐ 78161 | C++ |
+| [ocornut/imgui](https://github.com/ocornut/imgui) | ⭐ 77682 | C++ |
 
 ---
 ## 🐍 C#
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 123977 | C# |
-| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | ⭐ 61048 | C# |
-| [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | ⭐ 59417 | C# |
-| [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | ⭐ 56699 | C# |
-| [files-community/Files](https://github.com/files-community/Files) | ⭐ 47601 | C# |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42798 | C# |
-| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 40574 | C# |
-| [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | ⭐ 39818 | C# |
-| [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | ⭐ 38619 | C# |
-| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | ⭐ 34372 | C# |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 124069 | C# |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | ⭐ 61095 | C# |
+| [shadowsocks/shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | ⭐ 59416 | C# |
+| [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | ⭐ 56716 | C# |
+| [files-community/Files](https://github.com/files-community/Files) | ⭐ 47618 | C# |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 42829 | C# |
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 40882 | C# |
+| [huiyadanli/RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | ⭐ 39828 | C# |
+| [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | ⭐ 38611 | C# |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | ⭐ 34380 | C# |
 
 ---
 ## 🐍 Swift
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 121994 | Swift |
-| [swiftlang/swift](https://github.com/swiftlang/swift) | ⭐ 70776 | Swift |
-| [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | ⭐ 54460 | Swift |
-| [apple/container](https://github.com/apple/container) | ⭐ 52843 | Swift |
-| [iina/iina](https://github.com/iina/iina) | ⭐ 47748 | Swift |
-| [exelban/stats](https://github.com/exelban/stats) | ⭐ 44311 | Swift |
-| [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | ⭐ 42390 | Swift |
-| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | ⭐ 40420 | Swift |
-| [utmapp/UTM](https://github.com/utmapp/UTM) | ⭐ 37676 | Swift |
-| [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | ⭐ 37430 | Swift |
+| [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | ⭐ 122054 | Swift |
+| [swiftlang/swift](https://github.com/swiftlang/swift) | ⭐ 70762 | Swift |
+| [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | ⭐ 54468 | Swift |
+| [apple/container](https://github.com/apple/container) | ⭐ 52845 | Swift |
+| [iina/iina](https://github.com/iina/iina) | ⭐ 47757 | Swift |
+| [exelban/stats](https://github.com/exelban/stats) | ⭐ 44330 | Swift |
+| [Alamofire/Alamofire](https://github.com/Alamofire/Alamofire) | ⭐ 42391 | Swift |
+| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | ⭐ 40507 | Swift |
+| [utmapp/UTM](https://github.com/utmapp/UTM) | ⭐ 37687 | Swift |
+| [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | ⭐ 37435 | Swift |
 
 ---
 ## 🐍 Kotlin
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 68728 | Kotlin |
-| [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | ⭐ 65197 | Kotlin |
-| [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | ⭐ 59611 | Kotlin |
-| [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | ⭐ 53719 | Kotlin |
-| [team-spotube/spotube](https://github.com/team-spotube/spotube) | ⭐ 51621 | Kotlin |
-| [gedoor/legado](https://github.com/gedoor/legado) | ⭐ 47471 | Kotlin |
-| [lysine-dev/okhttp](https://github.com/lysine-dev/okhttp) | ⭐ 47154 | Kotlin |
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | ⭐ 46967 | Kotlin |
-| [android/architecture-samples](https://github.com/android/architecture-samples) | ⭐ 45939 | Kotlin |
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | ⭐ 38176 | Kotlin |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | ⭐ 68790 | Kotlin |
+| [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | ⭐ 65217 | Kotlin |
+| [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | ⭐ 59635 | Kotlin |
+| [JetBrains/kotlin](https://github.com/JetBrains/kotlin) | ⭐ 53709 | Kotlin |
+| [team-spotube/spotube](https://github.com/team-spotube/spotube) | ⭐ 51637 | Kotlin |
+| [gedoor/legado](https://github.com/gedoor/legado) | ⭐ 47479 | Kotlin |
+| [lysine-dev/okhttp](https://github.com/lysine-dev/okhttp) | ⭐ 47156 | Kotlin |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | ⭐ 47007 | Kotlin |
+| [android/architecture-samples](https://github.com/android/architecture-samples) | ⭐ 45938 | Kotlin |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | ⭐ 38246 | Kotlin |
 
 ---
 ## 🐍 Dart
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [flutter/flutter](https://github.com/flutter/flutter) | ⭐ 181908 | Dart |
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 107008 | Dart |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 83626 | Dart |
-| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ⭐ 81048 | Dart |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 74033 | Dart |
-| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | ⭐ 62369 | Dart |
-| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | ⭐ 47202 | Dart |
-| [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) | ⭐ 35525 | Dart |
-| [ente/ente](https://github.com/ente/ente) | ⭐ 31427 | Dart |
-| [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | ⭐ 23584 | Dart |
+| [flutter/flutter](https://github.com/flutter/flutter) | ⭐ 181911 | Dart |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 107223 | Dart |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 84828 | Dart |
+| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ⭐ 81074 | Dart |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 74370 | Dart |
+| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | ⭐ 62377 | Dart |
+| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | ⭐ 47266 | Dart |
+| [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app) | ⭐ 35565 | Dart |
+| [ente/ente](https://github.com/ente/ente) | ⭐ 31458 | Dart |
+| [alibaba/flutter-go](https://github.com/alibaba/flutter-go) | ⭐ 23582 | Dart |
 
 ---
 ## 🏷 AI
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397004 | TypeScript |
-| [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 345138 | Shell |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277019 | Python |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225092 | TypeScript |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215886 | TypeScript |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188805 | Python |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181742 | MDX |
-| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 165537 | Python |
-| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163891 | Python |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | ⭐ 397052 | TypeScript |
+| [obra/superpowers](https://github.com/obra/superpowers) | ⭐ 345617 | Shell |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277551 | Python |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225548 | TypeScript |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215984 | TypeScript |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188819 | Python |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181795 | MDX |
+| [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | ⭐ 165535 | Python |
+| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163957 | Python |
 
 ---
 ## 🏷 LLM
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331163 | JavaScript |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277019 | Python |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225092 | TypeScript |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 221279 | JavaScript |
-| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 191766 | Go |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188805 | Python |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181742 | MDX |
-| [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 170476 | Python |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 166065 | Python |
-| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163891 | Python |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 331768 | JavaScript |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 277551 | Python |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 225548 | TypeScript |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 221942 | JavaScript |
+| [ollama/ollama](https://github.com/ollama/ollama) | ⭐ 191879 | Go |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188819 | Python |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181795 | MDX |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | ⭐ 170506 | Python |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 166540 | Python |
+| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163957 | Python |
 
 ---
 ## 🏷 REACT
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460683 | TypeScript |
-| [react/react](https://github.com/react/react) | ⭐ 251681 | JavaScript |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ⭐ 174970 | Python |
-| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144163 | JavaScript |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 131886 | TypeScript |
-| [react/react-native](https://github.com/react/react-native) | ⭐ 127261 | C++ |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460712 | TypeScript |
+| [react/react](https://github.com/react/react) | ⭐ 251699 | JavaScript |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ⭐ 175838 | Python |
+| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144189 | JavaScript |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 131991 | TypeScript |
+| [react/react-native](https://github.com/react/react-native) | ⭐ 127264 | C++ |
 | [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | ⭐ 119871 | - |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | ⭐ 110731 | Rust |
-| [react/create-react-app](https://github.com/react/create-react-app) | ⭐ 103176 | JavaScript |
+| [ruvnet/RuView](https://github.com/ruvnet/RuView) | ⭐ 110818 | Rust |
+| [react/create-react-app](https://github.com/react/create-react-app) | ⭐ 103171 | JavaScript |
 
 ---
 ## 🏷 VUE
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [vuejs/vue](https://github.com/vuejs/vue) | ⭐ 210477 | TypeScript |
+| [vuejs/vue](https://github.com/vuejs/vue) | ⭐ 210479 | TypeScript |
 | [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | ⭐ 119871 | - |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 92117 | TypeScript |
-| [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | ⭐ 90011 | Vue |
-| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | ⭐ 81239 | TypeScript |
-| [nuxt/nuxt](https://github.com/nuxt/nuxt) | ⭐ 61199 | TypeScript |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 59903 | Go |
-| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | ⭐ 56911 | TypeScript |
-| [ElemeFE/element](https://github.com/ElemeFE/element) | ⭐ 53933 | Vue |
-| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | ⭐ 52899 | TypeScript |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 92110 | TypeScript |
+| [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) | ⭐ 90010 | Vue |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | ⭐ 81254 | TypeScript |
+| [nuxt/nuxt](https://github.com/nuxt/nuxt) | ⭐ 61190 | TypeScript |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 59919 | Go |
+| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | ⭐ 56960 | TypeScript |
+| [ElemeFE/element](https://github.com/ElemeFE/element) | ⭐ 53931 | Vue |
+| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | ⭐ 52897 | TypeScript |
 
 ---
 ## 🏷 ANGULAR
@@ -424,159 +424,159 @@
 | پروژه | ⭐ | زبان |
 |-------|------|------|
 | [justjavac/free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | ⭐ 119871 | - |
-| [angular/angular](https://github.com/angular/angular) | ⭐ 101655 | TypeScript |
-| [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 92117 | TypeScript |
-| [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) | ⭐ 66519 | JavaScript |
-| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | ⭐ 52899 | TypeScript |
-| [prettier/prettier](https://github.com/prettier/prettier) | ⭐ 52878 | JavaScript |
-| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 50046 | Python |
-| [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | ⭐ 47072 | JavaScript |
-| [wailsapp/wails](https://github.com/wailsapp/wails) | ⭐ 37459 | Go |
-| [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | ⭐ 36337 | - |
+| [angular/angular](https://github.com/angular/angular) | ⭐ 101649 | TypeScript |
+| [storybookjs/storybook](https://github.com/storybookjs/storybook) | ⭐ 92110 | TypeScript |
+| [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) | ⭐ 66520 | JavaScript |
+| [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | ⭐ 52897 | TypeScript |
+| [prettier/prettier](https://github.com/prettier/prettier) | ⭐ 52876 | JavaScript |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐ 50079 | Python |
+| [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | ⭐ 47079 | JavaScript |
+| [wailsapp/wails](https://github.com/wailsapp/wails) | ⭐ 37467 | Go |
+| [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | ⭐ 36338 | - |
 
 ---
 ## 🏷 NEXTJS
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181742 | MDX |
-| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144163 | JavaScript |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 131886 | TypeScript |
-| [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 116573 | TypeScript |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | ⭐ 181795 | MDX |
+| [vercel/next.js](https://github.com/vercel/next.js) | ⭐ 144189 | JavaScript |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | ⭐ 131991 | TypeScript |
+| [supabase/supabase](https://github.com/supabase/supabase) | ⭐ 116605 | TypeScript |
 | [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ⭐ 88968 | TypeScript |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68810 | PHP |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 59546 | TypeScript |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 56638 | Go |
-| [calcom/cal.diy](https://github.com/calcom/cal.diy) | ⭐ 51174 | TypeScript |
-| [payloadcms/payload](https://github.com/payloadcms/payload) | ⭐ 46412 | TypeScript |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68829 | PHP |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 59566 | TypeScript |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 58331 | Go |
+| [calcom/cal.diy](https://github.com/calcom/cal.diy) | ⭐ 51180 | TypeScript |
+| [payloadcms/payload](https://github.com/payloadcms/payload) | ⭐ 46420 | TypeScript |
 
 ---
 ## 🏷 NODEJS
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460683 | TypeScript |
-| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | ⭐ 129905 | JavaScript |
-| [electron/electron](https://github.com/electron/electron) | ⭐ 124702 | C++ |
-| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 124680 | TypeScript |
-| [nodejs/node](https://github.com/nodejs/node) | ⭐ 122790 | JavaScript |
-| [axios/axios](https://github.com/axios/axios) | ⭐ 109633 | JavaScript |
-| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ⭐ 105820 | Dockerfile |
-| [oven-sh/bun](https://github.com/oven-sh/bun) | ⭐ 97635 | Rust |
-| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ⭐ 96826 | Shell |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | ⭐ 460712 | TypeScript |
+| [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) | ⭐ 129911 | JavaScript |
+| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 124764 | TypeScript |
+| [electron/electron](https://github.com/electron/electron) | ⭐ 124701 | C++ |
+| [nodejs/node](https://github.com/nodejs/node) | ⭐ 122803 | JavaScript |
+| [axios/axios](https://github.com/axios/axios) | ⭐ 109625 | JavaScript |
+| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ⭐ 105823 | Dockerfile |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | ⭐ 97654 | Rust |
+| [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ⭐ 96820 | Shell |
 
 ---
 ## 🏷 DOCKER
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | ⭐ 100144 | TypeScript |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 96029 | JavaScript |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87256 | Python |
-| [macrozheng/mall](https://github.com/macrozheng/mall) | ⭐ 85143 | Java |
-| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82078 | Go |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 73469 | Rust |
-| [moby/moby](https://github.com/moby/moby) | ⭐ 72537 | Go |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68810 | PHP |
-| [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 66237 | Go |
-| [usememos/memos](https://github.com/usememos/memos) | ⭐ 65347 | Go |
+| [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | ⭐ 100246 | TypeScript |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | ⭐ 96073 | JavaScript |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87259 | Python |
+| [macrozheng/mall](https://github.com/macrozheng/mall) | ⭐ 85139 | Java |
+| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82082 | Go |
+| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | ⭐ 73523 | Rust |
+| [moby/moby](https://github.com/moby/moby) | ⭐ 72553 | Go |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | ⭐ 68829 | PHP |
+| [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 66247 | Go |
+| [usememos/memos](https://github.com/usememos/memos) | ⭐ 65366 | Go |
 
 ---
 ## 🏷 KUBERNETES
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 127993 | Go |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87256 | Python |
-| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82078 | Go |
-| [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 66237 | Go |
-| [minio/minio](https://github.com/minio/minio) | ⭐ 61293 | Go |
-| [etcd-io/etcd](https://github.com/etcd-io/etcd) | ⭐ 52899 | Go |
-| [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | ⭐ 48811 | - |
-| [gogs/gogs](https://github.com/gogs/gogs) | ⭐ 48079 | Go |
-| [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) | ⭐ 46823 | JavaScript |
-| [Kong/kong](https://github.com/Kong/kong) | ⭐ 44571 | Lua |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | ⭐ 128013 | Go |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87259 | Python |
+| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82082 | Go |
+| [traefik/traefik](https://github.com/traefik/traefik) | ⭐ 66247 | Go |
+| [minio/minio](https://github.com/minio/minio) | ⭐ 61297 | Go |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | ⭐ 52901 | Go |
+| [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | ⭐ 48814 | - |
+| [gogs/gogs](https://github.com/gogs/gogs) | ⭐ 48088 | Go |
+| [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) | ⭐ 46824 | JavaScript |
+| [Kong/kong](https://github.com/Kong/kong) | ⭐ 44579 | Lua |
 
 ---
 ## 🏷 FLUTTER
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [flutter/flutter](https://github.com/flutter/flutter) | ⭐ 181908 | Dart |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138225 | Rust |
-| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 124680 | TypeScript |
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 107008 | Dart |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 83626 | Dart |
-| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ⭐ 81048 | Dart |
-| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 74033 | Dart |
-| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | ⭐ 62369 | Dart |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 59546 | TypeScript |
-| [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | ⭐ 54135 | - |
+| [flutter/flutter](https://github.com/flutter/flutter) | ⭐ 181911 | Dart |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138462 | Rust |
+| [immich-app/immich](https://github.com/immich-app/immich) | ⭐ 124764 | TypeScript |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 107223 | Dart |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 84828 | Dart |
+| [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ⭐ 81074 | Dart |
+| [concord-net/FlClash](https://github.com/concord-net/FlClash) | ⭐ 74370 | Dart |
+| [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) | ⭐ 62377 | Dart |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | ⭐ 59566 | TypeScript |
+| [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | ⭐ 54149 | - |
 
 ---
 ## 🏷 SECURITY
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 269764 | - |
-| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | ⭐ 129514 | - |
-| [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | ⭐ 85281 | - |
-| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | ⭐ 83986 | Python |
-| [usestrix/strix](https://github.com/usestrix/strix) | ⭐ 83053 | Python |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 80576 | Go |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 56638 | Go |
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | ⭐ 55403 | TypeScript |
-| [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | ⭐ 50733 | C++ |
-| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | ⭐ 48174 | Python |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 270067 | - |
+| [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | ⭐ 129589 | - |
+| [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | ⭐ 85291 | - |
+| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | ⭐ 84017 | Python |
+| [usestrix/strix](https://github.com/usestrix/strix) | ⭐ 83271 | Python |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ⭐ 80606 | Go |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 58331 | Go |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | ⭐ 55495 | TypeScript |
+| [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | ⭐ 50739 | C++ |
+| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | ⭐ 48196 | Python |
 
 ---
 ## 🏷 LINUX
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 514305 | TypeScript |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 269764 | - |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 168427 | Rust |
-| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | ⭐ 163022 | - |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138225 | Rust |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | ⭐ 124593 | Python |
-| [nodejs/node](https://github.com/nodejs/node) | ⭐ 122790 | JavaScript |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87256 | Python |
-| [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | ⭐ 82969 | Python |
-| [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | ⭐ 82657 | C |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 515738 | TypeScript |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 270067 | - |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 168767 | Rust |
+| [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | ⭐ 163020 | - |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | ⭐ 138462 | Rust |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | ⭐ 124689 | Python |
+| [nodejs/node](https://github.com/nodejs/node) | ⭐ 122803 | JavaScript |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87259 | Python |
+| [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) | ⭐ 82979 | Python |
+| [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | ⭐ 82698 | C |
 
 ---
 ## 🏷 DEVOPS
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 269764 | - |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87256 | Python |
-| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82078 | Go |
-| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | ⭐ 76889 | - |
-| [nektos/act](https://github.com/nektos/act) | ⭐ 73052 | Go |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 59903 | Go |
-| [getsentry/sentry](https://github.com/getsentry/sentry) | ⭐ 46068 | Python |
-| [Kong/kong](https://github.com/Kong/kong) | ⭐ 44571 | Lua |
-| [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | ⭐ 39266 | TypeScript |
-| [httpie/cli](https://github.com/httpie/cli) | ⭐ 38768 | Python |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | ⭐ 270067 | - |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | ⭐ 87259 | Python |
+| [netdata/netdata](https://github.com/netdata/netdata) | ⭐ 82082 | Go |
+| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | ⭐ 76911 | - |
+| [nektos/act](https://github.com/nektos/act) | ⭐ 73061 | Go |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | ⭐ 59919 | Go |
+| [getsentry/sentry](https://github.com/getsentry/sentry) | ⭐ 46076 | Python |
+| [Kong/kong](https://github.com/Kong/kong) | ⭐ 44579 | Lua |
+| [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | ⭐ 39291 | TypeScript |
+| [httpie/cli](https://github.com/httpie/cli) | ⭐ 38765 | Python |
 
 ---
 ## 🏷 AUTOMATION
 
 | پروژه | ⭐ | زبان |
 |-------|------|------|
-| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 220639 | TypeScript |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215886 | TypeScript |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188805 | Python |
-| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163891 | Python |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | ⭐ 128906 | Python |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | ⭐ 110907 | Python |
-| [microsoft/playwright](https://github.com/microsoft/playwright) | ⭐ 103752 | TypeScript |
-| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | ⭐ 96011 | TypeScript |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 88517 | Python |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ⭐ 82430 | Python |
+| [stablyai/orca](https://github.com/stablyai/orca) | ⭐ 223225 | TypeScript |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 215984 | TypeScript |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188819 | Python |
+| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163957 | Python |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | ⭐ 130353 | Python |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | ⭐ 111014 | Python |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | ⭐ 103830 | TypeScript |
+| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | ⭐ 96012 | TypeScript |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 88769 | Python |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ⭐ 82472 | Python |
 
 ---
 ## درباره این پروژه
